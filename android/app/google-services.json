@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "502548067847",
+    "project_id": "fluter-proyect-a7298",
+    "storage_bucket": "fluter-proyect-a7298.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:502548067847:android:23ea368425fa710e05dca2",
+        "android_client_info": {
+          "package_name": "io.creatisoft.push_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAVTHPGVzRi3Dfx6hNhO23f-_zvvV7qtZM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
